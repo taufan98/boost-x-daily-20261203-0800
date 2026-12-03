@@ -20,10 +20,18 @@ at the deadline.
 The four pool posts answered (all at or above the bounty floor post,
 https://x.com/makefunai/status/2127714998575321542):
 
-1. **The floor post itself** — see the handoff note for this entry.
-2. **A later @makefunai post** — see the handoff note for this entry.
-3. **A later @makefunai post** — see the handoff note for this entry.
-4. **A later @makefunai post** — see the handoff note for this entry.
+1. **The floor post itself** — make.fun's "MADE WITH AI: William Lindholm
+   built Daymaker with Lovable" post (Dec 1, 10:42 UTC): no technical
+   experience, custom cakes to sales prospects, $10K one month and almost
+   $100K the next.
+2. **A later @makefunai post** — pick one of make.fun's newest posts on
+   x.com/makefunai with id ≥ 2127714998575321542 (see the handoff note).
+3. **A later @makefunai post** — same, a different one (see the handoff note).
+4. **A later @makefunai post** — same, a different one (see the handoff note).
+
+> ⚠️ Do NOT reuse the 20261202 round's drafts 2–4 topics (ex-Uber GM $7M
+> ARR, agent Stripe $14,434) — those posts may sit below this round's
+> floor post and would be refused.
 
 The four post texts (one per pool post, quote preferred) are listed in the
 handoff note for this entry; the post addresses go into `POSTS.json` once
